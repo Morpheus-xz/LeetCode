@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Morpheus-xz/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Morpheus-xz/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Morpheus-xz/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4007-widest-possible-fence](https://github.com/Morpheus-xz/LeetCode/tree/master/4007-widest-possible-fence) |
 | [4044-count-good-cyclic-rotations](https://github.com/Morpheus-xz/LeetCode/tree/master/4044-count-good-cyclic-rotations) |
 ## Binary Search
 |  |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3804-number-of-centered-subarrays](https://github.com/Morpheus-xz/LeetCode/tree/master/3804-number-of-centered-subarrays) |
 | [3934-smallest-unique-subarray](https://github.com/Morpheus-xz/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3945-digit-frequency-score](https://github.com/Morpheus-xz/LeetCode/tree/master/3945-digit-frequency-score) |
+| [4007-widest-possible-fence](https://github.com/Morpheus-xz/LeetCode/tree/master/4007-widest-possible-fence) |
 ## Sliding Window
 |  |
 | ------- |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Morpheus-xz/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Morpheus-xz/LeetCode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Morpheus-xz/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4007-widest-possible-fence](https://github.com/Morpheus-xz/LeetCode/tree/master/4007-widest-possible-fence) |
 ## Math
 |  |
 | ------- |
@@ -647,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3804-number-of-centered-subarrays](https://github.com/Morpheus-xz/LeetCode/tree/master/3804-number-of-centered-subarrays) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Morpheus-xz/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Morpheus-xz/LeetCode/tree/master/3886-sum-of-sortable-integers) |
+| [4007-widest-possible-fence](https://github.com/Morpheus-xz/LeetCode/tree/master/4007-widest-possible-fence) |
 ## Number Theory
 |  |
 | ------- |
