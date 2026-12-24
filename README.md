@@ -390,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/Morpheus-xz/LeetCode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Morpheus-xz/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/Morpheus-xz/LeetCode/tree/master/2409-count-days-spent-together) |
+| [2745-construct-the-longest-new-string](https://github.com/Morpheus-xz/LeetCode/tree/master/2745-construct-the-longest-new-string) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Morpheus-xz/LeetCode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Morpheus-xz/LeetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Morpheus-xz/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -700,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Morpheus-xz/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2498-frog-jump-ii](https://github.com/Morpheus-xz/LeetCode/tree/master/2498-frog-jump-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Morpheus-xz/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2745-construct-the-longest-new-string](https://github.com/Morpheus-xz/LeetCode/tree/master/2745-construct-the-longest-new-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Morpheus-xz/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Morpheus-xz/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/Morpheus-xz/LeetCode/tree/master/3075-maximize-happiness-of-selected-children) |
@@ -886,6 +888,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Morpheus-xz/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Morpheus-xz/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Morpheus-xz/LeetCode/tree/master/2262-total-appeal-of-a-string) |
+| [2745-construct-the-longest-new-string](https://github.com/Morpheus-xz/LeetCode/tree/master/2745-construct-the-longest-new-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Morpheus-xz/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Morpheus-xz/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/Morpheus-xz/LeetCode/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
@@ -1070,6 +1073,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Morpheus-xz/LeetCode/tree/master/0319-bulb-switcher) |
 | [0810-chalkboard-xor-game](https://github.com/Morpheus-xz/LeetCode/tree/master/0810-chalkboard-xor-game) |
 | [2396-strictly-palindromic-number](https://github.com/Morpheus-xz/LeetCode/tree/master/2396-strictly-palindromic-number) |
+| [2745-construct-the-longest-new-string](https://github.com/Morpheus-xz/LeetCode/tree/master/2745-construct-the-longest-new-string) |
 | [3227-vowels-game-in-a-string](https://github.com/Morpheus-xz/LeetCode/tree/master/3227-vowels-game-in-a-string) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Morpheus-xz/LeetCode/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Boyer–Moore Majority Vote Algorithm
